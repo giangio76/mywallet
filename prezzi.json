@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21T14:42:04Z",
+  "updated": "2026-12-21T22:26:46Z",
   "currency": "EUR",
   "prices": {
-    "IE00B4L5Y983": 130.71,
-    "IE00BMG6Z448": 7.65,
-    "IE00BJ5JPG56": 4.56,
-    "IE00BDVPNG13": 97.52,
-    "IE000X59ZHE2": 9.55,
-    "IE000U58J0M1": 20.53
+    "IE00B4L5Y983": 130.61,
+    "IE00BMG6Z448": 7.6,
+    "IE00BJ5JPG56": 4.55,
+    "IE00BDVPNG13": 96.41,
+    "IE000X59ZHE2": 9.41,
+    "IE000U58J0M1": 20.45
   },
   "source": {
     "IE00B4L5Y983": "justETF",
